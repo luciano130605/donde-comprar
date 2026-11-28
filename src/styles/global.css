@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
-/* Estilo "app": fondo gris muy claro, tarjetas blancas bien redondeadas, ciruela y acento naranja. */
+/* Estilo "Bolsillo": fondo lila muy claro, tarjetas blancas de 20-24px, violeta como color principal y acento amarillo. */
 @theme inline {
-  --font-display: "Geist", "Segoe UI", system-ui, sans-serif;
-  --font-sans: "Geist", "Segoe UI", system-ui, sans-serif;
+  --font-display: "DM Sans", Arial, sans-serif;
+  --font-sans: "DM Sans", Arial, sans-serif;
   --color-fondo: var(--fondo);
   --color-hoja: var(--hoja);
   --color-panel: var(--panel);
@@ -21,18 +21,18 @@
 
 :root {
   color-scheme: light;
-  --fondo: #f8f5f3;
+  --fondo: #f7f6fb;
   --hoja: #ffffff;
-  --panel: #f3ecf1;
-  --texto: #2e1630;
-  --apagado: #725d72;
-  --borde: #eadfe7;
-  --primario: #3d1640;
-  --primario-texto: #ffb463;
-  --sello: #ff9f45;
-  --sello-texto: #2e1630;
-  --suave: #ffe2c4;
-  --suave-texto: #3d1640;
+  --panel: #f0ecfb;
+  --texto: #262239;
+  --apagado: #625d71;
+  --borde: #e5e1ee;
+  --primario: #5132b6;
+  --primario-texto: #ffffff;
+  --sello: #ffeeaf;
+  --sello-texto: #352453;
+  --suave: #ede8fa;
+  --suave-texto: #38247d;
   --alerta: #b3261e;
   --ease-salida: cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -40,32 +40,36 @@
 /* Tema oscuro: se activa con data-theme="dark", o con el del sistema si no hay elección guardada. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --fondo: #1c0f1d;
-  --hoja: #281829;
-  --panel: #352236;
-  --texto: #f6eef2;
-  --apagado: #c3adc1;
-  --borde: #442d45;
-  --primario: #ff9f45;
-  --primario-texto: #2e1630;
-  --suave: #4a2a2c;
-  --suave-texto: #ffc68a;
+  --fondo: #151129;
+  --hoja: #1f1a38;
+  --panel: #2a2348;
+  --texto: #f1eefb;
+  --apagado: #b4aecb;
+  --borde: #352d57;
+  --primario: #7a58e0;
+  --primario-texto: #ffffff;
+  --sello: #ffeeaf;
+  --sello-texto: #352453;
+  --suave: #33295c;
+  --suave-texto: #d9ccff;
   --alerta: #ff8a80;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     color-scheme: dark;
-    --fondo: #1c0f1d;
-    --hoja: #281829;
-    --panel: #352236;
-    --texto: #f6eef2;
-    --apagado: #c3adc1;
-    --borde: #442d45;
-    --primario: #ff9f45;
-    --primario-texto: #2e1630;
-    --suave: #4a2a2c;
-    --suave-texto: #ffc68a;
+    --fondo: #151129;
+    --hoja: #1f1a38;
+    --panel: #2a2348;
+    --texto: #f1eefb;
+    --apagado: #b4aecb;
+    --borde: #352d57;
+    --primario: #7a58e0;
+    --primario-texto: #ffffff;
+    --sello: #ffeeaf;
+    --sello-texto: #352453;
+    --suave: #33295c;
+    --suave-texto: #d9ccff;
     --alerta: #ff8a80;
   }
 }
@@ -117,7 +121,7 @@ summary::-webkit-details-marker {
 .titulo {
   font-family: var(--font-display);
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 
 /* Único momento de movimiento: la barra flotante sube al cargar. */

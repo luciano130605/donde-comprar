@@ -301,7 +301,7 @@ export default function Comparador({ logos = {} }) {
       <main className="mx-auto max-w-xl px-4 py-24 text-center">
         <h1 className="titulo text-5xl">No pudimos cargar los precios</h1>
         <p className="mt-3 text-apagado">Revisá tu conexión y probá de nuevo.</p>
-        <button onClick={() => { setError(false); iniciar(); }} className="mt-6 h-12 rounded-full bg-sello px-8 font-bold text-sello-texto">Reintentar</button>
+        <button onClick={() => { setError(false); iniciar(); }} className="mt-6 h-12 rounded-full bg-primario px-8 font-bold text-primario-texto">Reintentar</button>
       </main>
     );
   }
@@ -452,7 +452,7 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
     return RUBROS.filter((r) => m.has(r)).map((r) => ({ rubro: r, items: m.get(r), total: conteoRubros.get(r) || 0 }));
   }, [agrupar, baseRes, conteoRubros]);
 
-  const tarjeta = 'rounded-3xl border border-borde bg-hoja';
+  const tarjeta = 'rounded-3xl border border-borde bg-hoja shadow-[0_5px_20px_rgba(57,38,84,0.04)]';
   // Descuento de hoy para UN producto en un súper: el mayor porcentaje que se puede usar con ese precio
   // (respeta el mínimo de compra y el tope). "pendiente" = una promo mejor que pide una compra mayor.
   const reglasDe = new Map(hoyPorTienda.map((x) => [x.t.id, x.reglas.filter((r) => r.tipo === 'porcentaje' && r.valor > 0)]));
@@ -577,10 +577,10 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
             <span className="sr-only">Buscar producto</span>
             <Icono n="buscar" className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-apagado" />
             <input ref={inputBusqueda} type="search" value={consulta} onChange={(e) => { setConsulta(e.target.value); if (vista !== 'productos') setVista('productos'); }} placeholder="Buscá un producto"
-              className="h-11 w-full rounded-2xl bg-panel pl-11 pr-4 font-semibold placeholder:font-semibold placeholder:text-apagado" />
+              className="h-12 w-full rounded-2xl border border-borde bg-hoja pl-11 pr-4 font-semibold placeholder:font-semibold placeholder:text-apagado focus:border-primario" />
           </label>
           <button type="button" onClick={() => { setFiltrosAbiertos((v) => !v); if (vista !== 'productos') setVista('productos'); }} aria-expanded={filtrosAbiertos} aria-label={hayFiltros ? 'Filtros (activos)' : 'Filtros'}
-            className="relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-sello text-sello-texto">
+            className="relative inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primario text-primario-texto">
             <Icono n="filtros" className="h-5 w-5" />
             {hayFiltros && <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-fondo bg-primario" />}
           </button>
@@ -680,7 +680,7 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
                   <p className="font-semibold">No encontramos el código {consultaDif.trim()} en {zona}.</p>
                   <p className="mt-1 text-sm text-apagado">Puede que no esté en la base de precios o que ese súper no lo informe.</p>
                   <div className="mt-3 flex flex-wrap gap-2">
-                    <button type="button" onClick={() => { setConsulta(''); inputBusqueda.current?.focus(); }} className="rounded-full bg-sello px-4 py-2 text-sm font-bold text-sello-texto">Buscar por nombre</button>
+                    <button type="button" onClick={() => { setConsulta(''); inputBusqueda.current?.focus(); }} className="rounded-full bg-primario px-4 py-2 text-sm font-bold text-primario-texto">Buscar por nombre</button>
                     {zonas && zonaId !== 'online' && zonas.some((z) => z.id === 'online') && (
                       <button type="button" onClick={() => onZona('online')} className="rounded-full border border-borde bg-hoja px-4 py-2 text-sm font-bold hover:border-apagado">Probar en tiendas online</button>
                     )}
@@ -742,17 +742,17 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
 
       <div className="caja pointer-events-none fixed inset-x-0 bottom-4 z-30 flex justify-center px-4">
         <div className={'transition-transform duration-300 ease-out motion-reduce:transition-none ' + (barraOculta ? 'translate-y-[3.75rem]' : '')}>
-        <nav aria-label="Secciones" className="pointer-events-auto flex gap-1 rounded-full border border-borde bg-hoja/35 p-1.5 shadow-xl shadow-black/15 backdrop-blur-md">
+        <nav aria-label="Secciones" className="pointer-events-auto flex gap-1 rounded-full border border-borde bg-panel/90 p-1.5 shadow-xl shadow-[#392654]/20 backdrop-blur-md">
           {[['productos', 'Precios', 'buscar'], null, ['descuentos', 'Descuentos', 'descuento']].map((it) => it ? (
             <button key={it[0]} type="button" aria-current={vista === it[0] ? 'page' : undefined} onClick={() => irA(it[0])}
-              className={'flex h-12 min-w-[5.5rem] flex-col items-center justify-center rounded-full px-4 text-[0.65rem] font-bold uppercase tracking-wide transition-colors ' + (vista === it[0] ? 'bg-sello text-sello-texto' : 'text-apagado hover:text-texto')}>
+              className={'flex h-12 min-w-[5.5rem] flex-col items-center justify-center rounded-full px-4 text-[0.65rem] font-bold uppercase tracking-wide transition-colors ' + (vista === it[0] ? 'bg-hoja text-suave-texto shadow-sm' : 'text-apagado hover:text-texto')}>
               <Icono n={it[2]} className="h-5 w-5" />
               {it[1]}
             </button>
           ) : (
             <div key="escanear" className="relative w-20 shrink-0">
               <button type="button" onClick={() => { setEscaneando(true); if (vista !== 'productos') setVista('productos'); }} aria-label="Escanear código de barras"
-                className="absolute left-1/2 -top-8 flex h-[4.5rem] w-[4.5rem] -translate-x-1/2 flex-col items-center justify-center rounded-full border-4 border-fondo bg-primario text-primario-texto shadow-lg shadow-black/30 transition-transform active:scale-95">
+                className="absolute left-1/2 -top-8 flex h-[4.5rem] w-[4.5rem] -translate-x-1/2 flex-col items-center justify-center rounded-full border-4 border-fondo bg-primario text-primario-texto shadow-lg shadow-[#5132b6]/40 transition-transform active:scale-95">
                 <Icono n="codigo" className="h-7 w-7" />
               </button>
             </div>
