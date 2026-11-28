@@ -6,26 +6,26 @@
       "nombre": "CABA",
       "archivo": "precios/caba.json",
       "fuente": "sepa",
-      "actualizado": "2026-11-12T09:30:00-03:00",
-      "productos": 13057,
-      "tiendas": 4
+      "actualizado": "2026-11-15T09:30:00-03:00",
+      "productos": 16713,
+      "tiendas": 7
     },
     {
       "id": "buenos-aires",
       "nombre": "Buenos Aires",
       "archivo": "precios/buenos-aires.json",
       "fuente": "sepa",
-      "actualizado": "2026-11-12T09:30:00-03:00",
-      "productos": 17352,
-      "tiendas": 8
+      "actualizado": "2026-11-15T09:30:00-03:00",
+      "productos": 20371,
+      "tiendas": 11
     },
     {
       "id": "online",
       "nombre": "Tiendas online (todo el país)",
       "archivo": "precios/online.json",
       "fuente": "online",
-      "actualizado": "2026-11-12T19:03:24.808Z",
-      "productos": 20318,
+      "actualizado": "2026-11-27T21:08:30.808Z",
+      "productos": 20764,
       "tiendas": 9
     }
   ]
