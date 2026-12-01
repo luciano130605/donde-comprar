@@ -1,7 +1,7 @@
 {
   "revisar": true,
   "_aviso": "Generado automáticamente. No se usa en la web. Revisar con `npm run promos:revisar` y pasar a config/promos.json a mano.",
-  "generadoEl": "2026-11-29T20:18:25.742Z",
+  "generadoEl": "2026-12-01T01:03:21.575Z",
   "fuentes": [
     "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
     "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
@@ -23,7 +23,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-445",
+      "id": "coto-545",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjetas de crédito Visa y Mastercard.",
@@ -56,7 +56,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-457",
+      "id": "coto-564",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "PLAN SUELDO En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
@@ -76,34 +76,65 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 20,
-      "tope": null,
-      "topePeriodo": null,
+      "valor": 30,
+      "tope": 20000,
+      "topePeriodo": "transaccion",
       "minimo": null,
-      "dias": [
-        2
-      ],
+      "dias": null,
       "canal": "online",
       "acumulable": null,
       "vigenteDesde": null,
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-482",
+      "id": "coto-457",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "En un pago con tarjetas de crédito TCI",
-      "bancoId": 8,
-      "icono": "logo_tci.png",
+      "medioTexto": "PLAN SUELDO En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
+      "bancoId": 5,
+      "icono": "logo_icbc_1.png",
       "textoOriginal": {
-        "textoDescuento": "20% DE DESCUENTO",
-        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-        "diasVigencia": "Martes"
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Tope de Reintegro de $20.000 por transacción. Aplican exclusiones. Ver legales.",
+        "diasVigencia": null
       },
       "aVerificar": [
         "medioPago",
         "minimo",
-        "vigencia"
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 20,
+      "tope": 15000,
+      "topePeriodo": "transaccion",
+      "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-456",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
+      "bancoId": 5,
+      "icono": "logo_icbc_1.png",
+      "textoOriginal": {
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Tope de reintegro de $15.000 por transacción. Aplican exclusiones. Ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
       ]
     },
     {
@@ -122,7 +153,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-456",
+      "id": "coto-563",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
@@ -142,6 +173,139 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
+      "valor": 30,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-445",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas de crédito Visa y Mastercard.",
+      "bancoId": 49,
+      "icono": "logo_columbia_1.png",
+      "textoOriginal": {
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 25,
+      "tope": 30000,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        1
+      ],
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-549",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal",
+      "bancoId": 16,
+      "icono": "logo_ciudad1.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta, aplican excluidos, ver legales.",
+        "diasVigencia": "Lunes"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "topePeriodo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 25,
+      "tope": 30000,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-440",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal",
+      "bancoId": 16,
+      "icono": "logo_ciudad1.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta, aplican excluidos, ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "topePeriodo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 15,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        3
+      ],
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-572",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
+      "bancoId": 0,
+      "icono": "logo_comunidad.png",
+      "textoOriginal": {
+        "textoDescuento": "15% DE DESCUENTO",
+        "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+        "diasVigencia": "Miercoles"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "tope",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
       "valor": 25,
       "tope": null,
       "topePeriodo": null,
@@ -149,6 +313,69 @@
       "dias": [
         2
       ],
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-586",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con Tarjetas prepagas Visa de PERSONAL PAY",
+      "bancoId": 0,
+      "icono": "Personal_pay.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro.  Aplican exclusiones. Ver legal.",
+        "diasVigencia": "Martes"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 20,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-482",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas de crédito TCI",
+      "bancoId": 8,
+      "icono": "logo_tci.png",
+      "textoOriginal": {
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 25,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
       "canal": "online",
       "acumulable": null,
       "vigenteDesde": null,
@@ -164,12 +391,13 @@
       "textoOriginal": {
         "textoDescuento": "25% DE DESCUENTO",
         "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-        "diasVigencia": "Martes"
+        "diasVigencia": null
       },
       "aVerificar": [
         "medioPago",
         "minimo",
-        "vigencia"
+        "vigencia",
+        "dias"
       ]
     },
     {
@@ -188,7 +416,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-461",
+      "id": "coto-561",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjetas crédito y débito Visa",
@@ -208,6 +436,135 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
+      "valor": 20,
+      "tope": 25000,
+      "topePeriodo": "transaccion",
+      "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-461",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas crédito y débito Visa",
+      "bancoId": 20,
+      "icono": "logo_patagonia2.png",
+      "textoOriginal": {
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Tope de reintegro $25.000 por transacción. Aplican exclusiones. Ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 20,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        2
+      ],
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-585",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas de crédito TCI",
+      "bancoId": 8,
+      "icono": "logo_tci.png",
+      "textoOriginal": {
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+        "diasVigencia": "Martes"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 25,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-465",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard.",
+      "bancoId": 62,
+      "icono": "logo_supervielle2.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 20,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-464",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa.",
+      "bancoId": 62,
+      "icono": "logo_supervielle2.png",
+      "textoOriginal": {
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
       "valor": 25,
       "tope": null,
       "topePeriodo": null,
@@ -221,7 +578,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-465",
+      "id": "coto-570",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard.",
@@ -254,7 +611,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-464",
+      "id": "coto-569",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa.",
@@ -274,35 +631,33 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 25,
-      "tope": 30000,
+      "valor": 30,
+      "tope": null,
       "topePeriodo": null,
       "minimo": null,
-      "dias": [
-        1
-      ],
+      "dias": null,
       "canal": "online",
       "acumulable": null,
       "vigenteDesde": null,
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-440",
+      "id": "coto-449",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal",
-      "bancoId": 16,
-      "icono": "logo_ciudad1.png",
+      "medioTexto": "En un pago con tarjetas de crédito Cabal y Débito Cabal",
+      "bancoId": 35,
+      "icono": "logo_credicoop.png",
       "textoOriginal": {
-        "textoDescuento": "25% DE DESCUENTO",
-        "observacion": "Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta, aplican excluidos, ver legales.",
-        "diasVigencia": "Lunes"
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
+        "diasVigencia": null
       },
       "aVerificar": [
         "medioPago",
         "minimo",
-        "topePeriodo",
-        "vigencia"
+        "vigencia",
+        "dias"
       ]
     },
     {
@@ -321,7 +676,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-449",
+      "id": "coto-556",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjetas de crédito Cabal y Débito Cabal",
@@ -345,6 +700,40 @@
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-447",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas crédito y débito Visa",
+      "bancoId": 17,
+      "icono": "logo_comafi2.png",
+      "textoOriginal": {
+        "textoDescuento": "35% DE DESCUENTO",
+        "observacion": "Cartera general con tope de reintegro $ 15.000 por transacción, para Segmento Unico tope de reintegro $ 25.000 por transacción. Aplican exclusiones. Ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "tope",
+        "vigencia",
+        "dias"
+      ],
+      "notas": "La observación menciona más de un tope: elegir el que corresponde."
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 35,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
       "dias": [
         2
       ],
@@ -354,7 +743,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-447",
+      "id": "coto-554",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjetas crédito y débito Visa",
@@ -380,6 +769,38 @@
       "tope": 12000,
       "topePeriodo": "semana",
       "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-477",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+      "bancoId": 76,
+      "icono": "logo_naranjax2.png",
+      "textoOriginal": {
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 30,
+      "tope": 12000,
+      "topePeriodo": "semana",
+      "minimo": null,
       "dias": [
         2
       ],
@@ -389,7 +810,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-477",
+      "id": "coto-581",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
@@ -413,6 +834,38 @@
       "tope": 9500,
       "topePeriodo": "semana",
       "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-475",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+      "bancoId": 76,
+      "icono": "logo_naranjax2.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 25,
+      "tope": 9500,
+      "topePeriodo": "semana",
+      "minimo": null,
       "dias": [
         2
       ],
@@ -422,7 +875,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-475",
+      "id": "coto-579",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
@@ -446,6 +899,38 @@
       "tope": 3000,
       "topePeriodo": "semana",
       "minimo": null,
+      "dias": null,
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-473",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+      "bancoId": 76,
+      "icono": "logo_naranjax2.png",
+      "textoOriginal": {
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 20,
+      "tope": 3000,
+      "topePeriodo": "semana",
+      "minimo": null,
       "dias": [
         2
       ],
@@ -455,7 +940,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-473",
+      "id": "coto-577",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
@@ -475,81 +960,11 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 15,
-      "tope": null,
-      "topePeriodo": null,
-      "minimo": null,
-      "dias": [
-        0,
-        6
-      ],
-      "canal": "presencial",
-      "acumulable": null,
-      "vigenteDesde": null,
-      "vigenteHasta": null,
-      "verificadaEl": null,
-      "revisar": true,
-      "id": "coto-541",
-      "tienda": "coto",
-      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
-      "bancoId": 0,
-      "icono": "logo_mercadopago.png",
-      "textoOriginal": {
-        "textoDescuento": "15% DE DESCUENTO",
-        "observacion": "No válido para venta online (Coto Digital). Aplican exclusiones. Ver legal.",
-        "diasVigencia": "Sabado y Domingo"
-      },
-      "aVerificar": [
-        "medioPago",
-        "minimo",
-        "tope",
-        "vigencia"
-      ]
-    },
-    {
-      "medioPago": null,
-      "tipo": "porcentaje",
-      "valor": 30,
-      "tope": null,
-      "topePeriodo": null,
-      "minimo": null,
-      "dias": [
-        4
-      ],
-      "canal": "presencial",
-      "acumulable": null,
-      "vigenteDesde": null,
-      "vigenteHasta": null,
-      "verificadaEl": null,
-      "revisar": true,
-      "id": "coto-527",
-      "tienda": "coto",
-      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. En compras presenciales pagando desde tu celular CON VISA DÉBITO NFC con Bancos seleccionados.",
-      "bancoId": 0,
-      "icono": "logo_visa1.png",
-      "textoOriginal": {
-        "textoDescuento": "30% DE DESCUENTO",
-        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-        "diasVigencia": "Jueves"
-      },
-      "aVerificar": [
-        "medioPago",
-        "minimo",
-        "vigencia"
-      ]
-    },
-    {
-      "medioPago": null,
-      "tipo": "porcentaje",
       "valor": 25,
       "tope": 30000,
       "topePeriodo": null,
       "minimo": null,
-      "dias": [
-        1
-      ],
+      "dias": null,
       "canal": "presencial",
       "acumulable": null,
       "vigenteDesde": null,
@@ -565,12 +980,81 @@
       "textoOriginal": {
         "textoDescuento": "25% DE DESCUENTO",
         "observacion": "Tope de reintegro $30.000. Aplican exclusiones. Ver legales.",
-        "diasVigencia": "Lunes"
+        "diasVigencia": null
       },
       "aVerificar": [
         "medioPago",
         "minimo",
         "topePeriodo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 30,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-527",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. En compras presenciales pagando desde tu celular CON VISA DÉBITO NFC con Bancos seleccionados.",
+      "bancoId": 0,
+      "icono": "logo_visa1.png",
+      "textoOriginal": {
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 10,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-542",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito.",
+      "bancoId": 0,
+      "icono": "logo_beneficios_anses.png",
+      "textoOriginal": {
+        "textoDescuento": "10% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+        "diasVigencia": "De Lunes a Jueves"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
         "vigencia"
       ]
     },
@@ -590,7 +1074,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-444",
+      "id": "coto-544",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjetas de crédito Visa y Mastercard.",
@@ -610,34 +1094,65 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 20,
+      "valor": 10,
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
-      "dias": [
-        4
-      ],
+      "dias": null,
       "canal": "presencial",
       "acumulable": null,
       "vigenteDesde": null,
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-453",
+      "id": "coto-433",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito.",
-      "bancoId": 5,
-      "icono": "logo_icbc_1.png",
+      "medioTexto": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito.",
+      "bancoId": 0,
+      "icono": "logo_beneficios_anses.png",
       "textoOriginal": {
-        "textoDescuento": "20% DE DESCUENTO",
-        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
-        "diasVigencia": "Jueves"
+        "textoDescuento": "10% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+        "diasVigencia": null
       },
       "aVerificar": [
         "medioPago",
         "minimo",
-        "vigencia"
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 30,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-444",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjetas de crédito Visa y Mastercard.",
+      "bancoId": 49,
+      "icono": "logo_columbia_1.png",
+      "textoOriginal": {
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
       ]
     },
     {
@@ -648,7 +1163,7 @@
       "topePeriodo": null,
       "minimo": null,
       "dias": [
-        4
+        3
       ],
       "canal": "presencial",
       "acumulable": null,
@@ -656,16 +1171,16 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-458",
+      "id": "coto-571",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI",
+      "medioTexto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
       "bancoId": 0,
-      "icono": "logo_jubiladosypensionados.png",
+      "icono": "logo_comunidad.png",
       "textoOriginal": {
         "textoDescuento": "15% DE DESCUENTO",
-        "observacion": "Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
-        "diasVigencia": "Jueves"
+        "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+        "diasVigencia": "Miercoles"
       },
       "aVerificar": [
         "medioPago",
@@ -681,31 +1196,62 @@
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
-      "dias": [
-        0,
-        6
-      ],
+      "dias": null,
       "canal": "presencial",
       "acumulable": null,
       "vigenteDesde": null,
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-452",
+      "id": "coto-453",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. En un pago con tarjetas de crédito Visa y Mastercard",
+      "medioTexto": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito.",
       "bancoId": 5,
       "icono": "logo_icbc_1.png",
       "textoOriginal": {
         "textoDescuento": "20% DE DESCUENTO",
-        "observacion": "Sin tope de reintegro. Válido para el Sábado 28/11/2026 y Domingo 29/11/2026. Aplican exclusiones. Ver legales.",
-        "diasVigencia": "Sabado y Domingo"
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+        "diasVigencia": null
       },
       "aVerificar": [
         "medioPago",
         "minimo",
-        "vigencia"
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 15,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-458",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI",
+      "bancoId": 0,
+      "icono": "logo_jubiladosypensionados.png",
+      "textoOriginal": {
+        "textoDescuento": "15% DE DESCUENTO",
+        "observacion": "Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "tope",
+        "vigencia",
+        "dias"
       ]
     },
     {
@@ -724,7 +1270,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-460",
+      "id": "coto-543",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO",
@@ -748,6 +1294,137 @@
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-460",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO",
+      "bancoId": 0,
+      "icono": "logo_modo.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 25,
+      "tope": 30000,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        1
+      ],
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-546",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. Pagando con MODO desde la app de Ciudad con tarjetas de crédito del banco",
+      "bancoId": 16,
+      "icono": "logo_ciudad1.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Tope de reintegro $30.000. Aplican exclusiones. Ver legales.",
+        "diasVigencia": "Lunes"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "topePeriodo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 25,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-459",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
+      "bancoId": 0,
+      "icono": "logo_mercadopago.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 15,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-467",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
+      "bancoId": 0,
+      "icono": "logo_comunidad.png",
+      "textoOriginal": {
+        "textoDescuento": "15% DE DESCUENTO",
+        "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "tope",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 25,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
       "dias": [
         5
       ],
@@ -757,7 +1434,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-459",
+      "id": "coto-565",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
@@ -777,12 +1454,12 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 15,
+      "valor": 30,
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
       "dias": [
-        3
+        2
       ],
       "canal": "presencial",
       "acumulable": null,
@@ -790,21 +1467,20 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-467",
+      "id": "coto-551",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
-      "bancoId": 0,
-      "icono": "logo_comunidad.png",
+      "medioTexto": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO.",
+      "bancoId": 35,
+      "icono": "logo_credicoop.png",
       "textoOriginal": {
-        "textoDescuento": "15% DE DESCUENTO",
-        "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
-        "diasVigencia": "Miercoles"
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
+        "diasVigencia": "Martes"
       },
       "aVerificar": [
         "medioPago",
         "minimo",
-        "tope",
         "vigencia"
       ]
     },
@@ -815,9 +1491,7 @@
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
-      "dias": [
-        2
-      ],
+      "dias": null,
       "canal": "presencial",
       "acumulable": null,
       "vigenteDesde": null,
@@ -833,12 +1507,13 @@
       "textoOriginal": {
         "textoDescuento": "30% DE DESCUENTO",
         "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
-        "diasVigencia": "Martes"
+        "diasVigencia": null
       },
       "aVerificar": [
         "medioPago",
         "minimo",
-        "vigencia"
+        "vigencia",
+        "dias"
       ]
     },
     {
@@ -876,12 +1551,12 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 30,
+      "valor": 20,
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
       "dias": [
-        2
+        4
       ],
       "canal": "presencial",
       "acumulable": null,
@@ -889,16 +1564,16 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-448",
+      "id": "coto-550",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO.",
-      "bancoId": 35,
-      "icono": "logo_credicoop.png",
+      "medioTexto": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito.",
+      "bancoId": 5,
+      "icono": "logo_icbc_1.png",
       "textoOriginal": {
-        "textoDescuento": "30% DE DESCUENTO",
-        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
-        "diasVigencia": "Martes"
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+        "diasVigencia": "Jueves"
       },
       "aVerificar": [
         "medioPago",
@@ -922,7 +1597,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-443",
+      "id": "coto-553",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "Exclusivo en sucursales. Pagando con MODO desde la app de Columbia con tarjetas de débito y crédito del banco",
@@ -942,6 +1617,72 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
+      "valor": 15,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        4
+      ],
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-562",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI",
+      "bancoId": 0,
+      "icono": "logo_jubiladosypensionados.png",
+      "textoOriginal": {
+        "textoDescuento": "15% DE DESCUENTO",
+        "observacion": "Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
+        "diasVigencia": "Jueves"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "tope",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 30,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-448",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO.",
+      "bancoId": 35,
+      "icono": "logo_credicoop.png",
+      "textoOriginal": {
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
       "valor": 35,
       "tope": null,
       "topePeriodo": null,
@@ -955,7 +1696,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-446",
+      "id": "coto-555",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "Exclusivo en sucursales. Pagando con MODO desde la app de Comafi con tarjetas de débito y crédito del banco",
@@ -976,6 +1717,104 @@
       "medioPago": null,
       "tipo": "porcentaje",
       "valor": 30,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-443",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. Pagando con MODO desde la app de Columbia con tarjetas de débito y crédito del banco",
+      "bancoId": 49,
+      "icono": "logo_columbia_1.png",
+      "textoOriginal": {
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 15,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        2,
+        4
+      ],
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-566",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. Programa ciudadanía porteña",
+      "bancoId": 0,
+      "icono": "logo_ciudadania_portena.png",
+      "textoOriginal": {
+        "textoDescuento": "15% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+        "diasVigencia": "Martes y Jueves"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 35,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-446",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. Pagando con MODO desde la app de Comafi con tarjetas de débito y crédito del banco",
+      "bancoId": 17,
+      "icono": "logo_comafi2.png",
+      "textoOriginal": {
+        "textoDescuento": "35% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 30,
       "tope": 12000,
       "topePeriodo": "semana",
       "minimo": null,
@@ -988,7 +1827,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-476",
+      "id": "coto-580",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
@@ -1008,6 +1847,38 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
+      "valor": 30,
+      "tope": 12000,
+      "topePeriodo": "semana",
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-476",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+      "bancoId": 76,
+      "icono": "logo_naranjax2.png",
+      "textoOriginal": {
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
       "valor": 25,
       "tope": 9500,
       "topePeriodo": "semana",
@@ -1021,7 +1892,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-474",
+      "id": "coto-578",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
@@ -1041,6 +1912,38 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
+      "valor": 25,
+      "tope": 9500,
+      "topePeriodo": "semana",
+      "minimo": null,
+      "dias": null,
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-474",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+      "bancoId": 76,
+      "icono": "logo_naranjax2.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+        "diasVigencia": null
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia",
+        "dias"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
       "valor": 20,
       "tope": 3000,
       "topePeriodo": "semana",
@@ -1054,7 +1957,7 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-472",
+      "id": "coto-576",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
@@ -1074,37 +1977,33 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 10,
-      "tope": null,
-      "topePeriodo": null,
+      "valor": 20,
+      "tope": 3000,
+      "topePeriodo": "semana",
       "minimo": null,
-      "dias": [
-        1,
-        2,
-        3,
-        4
-      ],
+      "dias": null,
       "canal": "presencial",
       "acumulable": null,
       "vigenteDesde": null,
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-433",
+      "id": "coto-472",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito.",
-      "bancoId": 0,
-      "icono": "logo_beneficios_anses.png",
+      "medioTexto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+      "bancoId": 76,
+      "icono": "logo_naranjax2.png",
       "textoOriginal": {
-        "textoDescuento": "10% DE DESCUENTO",
-        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-        "diasVigencia": "De Lunes a Jueves"
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+        "diasVigencia": null
       },
       "aVerificar": [
         "medioPago",
         "minimo",
-        "vigencia"
+        "vigencia",
+        "dias"
       ]
     },
     {
@@ -1146,10 +2045,7 @@
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
-      "dias": [
-        2,
-        4
-      ],
+      "dias": null,
       "canal": "presencial",
       "acumulable": null,
       "vigenteDesde": null,
@@ -1165,12 +2061,13 @@
       "textoOriginal": {
         "textoDescuento": "15% DE DESCUENTO",
         "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-        "diasVigencia": "Martes y Jueves"
+        "diasVigencia": null
       },
       "aVerificar": [
         "medioPago",
         "minimo",
-        "vigencia"
+        "vigencia",
+        "dias"
       ]
     },
     {
@@ -1703,13 +2600,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-personal-pay-9qn9a9",
+      "id": "dia-personal-pay-cadq77",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Personal Pay, Personal Pay",
       "textoOriginal": {
         "titulo": " Personal Pay",
-        "terms": "BENEFICIO DE ALCANCE NACIONAL, VÁLIDO LOS DÍAS JUEVES COMPRENDIDOS DESDE EL 01/10/2026 HASTA EL 30/11/2026. LA PROMOCIÓN CONSISTE EN UN 15% (QUINCE POR CIENTO) DE REINTEGRO PAGANDO CON TARJETA PREPAGA VISA DE PERSONAL PAY (FÍSICA O VIRTUAL), CÓDIGO QR, NFC Y/O CUALQUIER OTRO MEDIO DE PAGO HABILITADO POR PERSONAL PAY EN LA BILLETERA DIGITAL, SIN TOPE DE REINTEGRO, CON UN MÍNIMO DE COMPRA DE $20.000 (PESOS VEINTE MIL), MÁXIMO UNA TRANSACCIÓN POR JUEVES POR USUARIO. EL REINTEGRO SERÁ APLICADO EN LA BILLETERA DENTRO DE LAS 72HS DE REALIZADA LA OPERACIÓN. EXCLUSIVO EN TIENDAS FÍSICAS Y EL SITIO WEB"
+        "terms": "BENEFICIO DE ALCANCE NACIONAL, VÁLIDO LOS DÍAS JUEVES COMPRENDIDOS DESDE EL 01/10/2026 HASTA EL 31/12/2026. LA PROMOCIÓN CONSISTE EN UN 15% (QUINCE POR CIENTO) DE REINTEGRO PAGANDO CON TARJETA PREPAGA VISA DE PERSONAL PAY (FÍSICA O VIRTUAL), CÓDIGO QR, NFC Y/O CUALQUIER OTRO MEDIO DE PAGO HABILITADO POR PERSONAL PAY EN LA BILLETERA DIGITAL, SIN TOPE DE REINTEGRO, CON UN MÍNIMO DE COMPRA DE $20.000 (PESOS VEINTE MIL), MÁXIMO UNA TRANSACCIÓN POR JUEVES POR USUARIO. EL REINTEGRO SERÁ APLICADO EN LA BILLETERA DENTRO DE LAS 72HS DE REALIZADA LA OPERACIÓN. EXCLUSIVO EN TIENDAS FÍSICAS Y EL SITIO WEB"
       },
       "aVerificar": [
         "medioPago",
@@ -1763,13 +2660,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-mercado-pago-i9nopd",
+      "id": "dia-mercado-pago-2ijgpa",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Mercado Pago, Mercado Pago",
       "textoOriginal": {
         "titulo": "Mercado Pago 10%",
-        "terms": "ONLINE:\nCAMPAÑA NÚMERO 13963481. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 02/11/2026 00:01 AL 30/11/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 20000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAGO”) EN LAS APPS DE MERCADO PAGO. EL BENEFICIO CONSISTE EN 10% EN PRODUCTOS O SERVICIOS SELECCIONADOS, EL LÍMITE DE DESCUENTO DEL BENEFICIO ES DE $ 199"
+        "terms": "MIÉRCOLES 02 Y 09 DE DICIEMBRE:\nQR:\nCAMPAÑA NÚMERO 14879628. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 01/12/2026 00:01 AL 13/12/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 400000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAGO”) EN LAS APPS DE MERCADO PAGO. EL BENEFICIO CONSISTE EN 10% EN PRODUCTOS O SERVICIOS SELECCIONADOS, EL LÍMITE DE DESCUE"
       },
       "aVerificar": [
         "medioPago",
@@ -1829,7 +2726,7 @@
       "medioTexto": "Banco del Sol, Banco del Sol",
       "textoOriginal": {
         "titulo": "Banco del Sol",
-        "terms": "CARTERA DE CONSUMO. LA PRESENTE ACCIÓN PROMOCIONAL ES ORGANIZADA POR BANCO DEL SOL S.A., CUIT N° 30-67793756-0, CON DOMICILIO EN AV. LEANDRO N. ALEM 1058, PB, CIUDAD AUTÓNOMA DE BUENOS AIRES (EN ADELANTE, EL \"BANCO\" O \"BDS\", INDISTINTAMENTE). PROMOCIÓN VÁLIDA PARA CLIENTES DE BDS QUE SE ENCUENTREN REGISTRADOS EN LA APLICACIÓN DEL BANCO Y QUE REALICEN COMPRAS CON LA TARJETA DE DÉBITO VISA EMITIDA POR EL BANCO. VÁLIDA TODOS LOS MARTES, DESDE EL 01/10/2026 HASTA EL 30/11/2026, AMBAS FECHAS INCLUSIVE (EN ADELANTE, EL “PLAZO”). APLICABLE EXCLUSIVAMENTE EN TODAS LAS SUCURSALES DE SUPERMERCADO DIA DE"
+        "terms": "CARTERA DE CONSUMO. LA PRESENTE ACCIÓN PROMOCIONAL ES ORGANIZADA POR BANCO DEL SOL S.A., CUIT N° 30-67793756-0, CON DOMICILIO EN AV. LEANDRO N. ALEM 1058, PB, CIUDAD AUTÓNOMA DE BUENOS AIRES (EN ADELANTE, EL \"BANCO\" O \"BDS\", INDISTINTAMENTE). PROMOCIÓN VÁLIDA PARA CLIENTES DE BDS QUE SE ENCUENTREN REGISTRADOS EN LA APLICACIÓN DEL BANCO Y QUE REALICEN COMPRAS CON LA TARJETA DE DÉBITO VISA EMITIDA POR EL BANCO. VÁLIDA TODOS LOS MARTES, DESDE EL 01/10/2026 HASTA EL 31/12/2026, AMBAS FECHAS INCLUSIVE (EN ADELANTE, EL “PLAZO”). APLICABLE EXCLUSIVAMENTE EN TODAS LAS SUCURSALES DE SUPERMERCADO DIA DE"
       },
       "aVerificar": [
         "medioPago",
@@ -1853,13 +2750,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-visa-zoujvq",
+      "id": "dia-visa-u5qevc",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Visa, Master Card, Cabal, American Express, Visa",
       "textoOriginal": {
         "titulo": "3CSI TC",
-        "terms": "CARTERA DE CONSUMO. PROMOCIÓN VÁLIDA PARA TODOS LOS DÍAS SÁBADO DEL 01/01/2026 AL 30/11/2026 EN TODAS LAS TIENDAS DIA Y WWW.DIAONLINE.COM.AR. PLAN 3 CUOTAS SIN INTERÉS CON LAS TARJETAS VISA, MASTERCARD, AMERICAN EXPRESS Y CABAL EMITIDAS EN LA REPÚBLICA ARGENTINA. EXCLUYE TARJETAS MASTERCARD CENCOSUD. VÁLIDO PARA COMPRAS CON TARJETA FÍSICA. DIA ARGENTINA S.A., DOMICILIO AV. RIVADAVIA 8875 1° PISO, CIUDAD AUTÓNOMA DE BUENOS AIRES, CUIT: 30-68584975-1.  TEM: 0,00% - TNA: 0,00% - TEA: 0,00% - CFTNA: 0,00%"
+        "terms": "CARTERA DE CONSUMO. PROMOCIÓN VÁLIDA PARA TODOS LOS DÍAS SÁBADO DEL 01/01/2026 AL 31/12/2026 EN TODAS LAS TIENDAS DIA Y WWW.DIAONLINE.COM.AR. PLAN 3 CUOTAS SIN INTERÉS CON LAS TARJETAS VISA, MASTERCARD, AMERICAN EXPRESS Y CABAL EMITIDAS EN LA REPÚBLICA ARGENTINA. EXCLUYE TARJETAS MASTERCARD CENCOSUD. VÁLIDO PARA COMPRAS CON TARJETA FÍSICA. DIA ARGENTINA S.A., DOMICILIO AV. RIVADAVIA 8875 1° PISO, CIUDAD AUTÓNOMA DE BUENOS AIRES, CUIT: 30-68584975-1.  TEM: 0,00% - TNA: 0,00% - TEA: 0,00% - CFTNA: 0,00%"
       },
       "aVerificar": [
         "medioPago",
@@ -1884,13 +2781,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-naranja-12y3jh5",
+      "id": "dia-naranja-65nmgq",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Naranja, Naranja",
       "textoOriginal": {
         "titulo": "Naranja 20%",
-        "terms": "PROMOCIÓN VÁLIDA LOS MARTES DEL MES DE NOVIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA ¨PROMO SUPERMERCADO NX”; APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA."
+        "terms": "PROMOCIÓN VÁLIDA LOS DÍAS MARTES DE LOS MESES DE NOVIEMBRE Y DICIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA 'PROMO SUPERMERCADO NX', APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE "
       },
       "aVerificar": [
         "medioPago",
@@ -1918,13 +2815,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-naranja-pnc80u",
+      "id": "dia-naranja-1rw0czj",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Naranja, Naranja",
       "textoOriginal": {
         "titulo": "Naranja 25%",
-        "terms": "PROMOCIÓN VÁLIDA LOS MARTES DEL MES DE NOVIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA ¨PROMO SUPERMERCADO NX”; APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA."
+        "terms": "PROMOCIÓN VÁLIDA LOS DÍAS MARTES DE LOS MESES DE NOVIEMBRE Y DICIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA 'PROMO SUPERMERCADO NX', APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE "
       },
       "aVerificar": [
         "medioPago",
@@ -1952,13 +2849,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-naranja-7zza9m",
+      "id": "dia-naranja-1a8nf8b",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Naranja, Naranja",
       "textoOriginal": {
         "titulo": "Naranja 30%",
-        "terms": "PROMOCIÓN VÁLIDA LOS MARTES DEL MES DE NOVIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA ¨PROMO SUPERMERCADO NX”; APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA."
+        "terms": "PROMOCIÓN VÁLIDA LOS DÍAS MARTES DE LOS MESES DE NOVIEMBRE Y DICIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA 'PROMO SUPERMERCADO NX', APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE "
       },
       "aVerificar": [
         "medioPago",
@@ -2175,13 +3072,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-tarjeta-ba-z6qhbr",
+      "id": "dia-tarjeta-ba-3d3gux",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Tarjeta BA",
       "textoOriginal": {
         "titulo": "Ciudadania Portena",
-        "terms": "PROMOCIÓN VIGENTE DESDE EL 01/01/2026 AL 30/11/2026 INCLUSIVE EN LOS SUPERMERCADOS DIA DE LA CIUDAD AUTONÓMA DE BUENOS AIRES PARA COMPRAS REALIZADAS LOS DÍAS LUNES Y JUEVES. VÁLIDA PARA TARJETA PRECARGADA SOCIAL PERTENECIENTE AL PROGRAMA CIUDADANÍA PORTEÑA DEL GOBIERNO DE LA CIUDAD DE BUENOS AIRES. SE OTORGARÁ 15% DE REINTEGRO POR EL TOTAL DE LA COMPRA SIN TOPE DE REINTEGRO. EL REINTEGRO SE REALIZARÁ EN LA TARJETA DENTRO DE LOS SIGUIENTES 10 DÍAS HÁBILES. SERÁ CONDICIÓN ESENCIAL, AL MOMENTO DE EFECTUAR EL REINTEGRO, QUE LA TARJETA SE ENCUENTRE VIGENTE Y EN ESTADO DE CUMPLIMIENTO NORMAL. LA PRE"
+        "terms": "PROMOCIÓN VIGENTE DESDE EL 01/01/2026 AL 31/12/2026 INCLUSIVE EN LOS SUPERMERCADOS DIA DE LA CIUDAD AUTONÓMA DE BUENOS AIRES PARA COMPRAS REALIZADAS LOS DÍAS LUNES Y JUEVES. VÁLIDA PARA TARJETA PRECARGADA SOCIAL PERTENECIENTE AL PROGRAMA CIUDADANÍA PORTEÑA DEL GOBIERNO DE LA CIUDAD DE BUENOS AIRES. SE OTORGARÁ 15% DE REINTEGRO POR EL TOTAL DE LA COMPRA SIN TOPE DE REINTEGRO. EL REINTEGRO SE REALIZARÁ EN LA TARJETA DENTRO DE LOS SIGUIENTES 10 DÍAS HÁBILES. SERÁ CONDICIÓN ESENCIAL, AL MOMENTO DE EFECTUAR EL REINTEGRO, QUE LA TARJETA SE ENCUENTRE VIGENTE Y EN ESTADO DE CUMPLIMIENTO NORMAL. LA PRE"
       },
       "aVerificar": [
         "medioPago",
