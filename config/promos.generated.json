@@ -1,7 +1,7 @@
 {
   "revisar": true,
   "_aviso": "Generado automáticamente. No se usa en la web. Revisar con `npm run promos:revisar` y pasar a config/promos.json a mano.",
-  "generadoEl": "2026-12-03T14:30:07.146Z",
+  "generadoEl": "2026-12-04T20:55:38.003Z",
   "fuentes": [
     "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
     "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
@@ -509,6 +509,41 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
+      "valor": 20,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        0,
+        6
+      ],
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-717",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
+      "bancoId": 0,
+      "icono": "logo_mercadopago.png",
+      "textoOriginal": {
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "No válido para venta online (Coto Digital). Aplican exclusiones. Ver legal.",
+        "diasVigencia": "Sabado y Domingo"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "tope",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
       "valor": 10,
       "tope": null,
       "topePeriodo": null,
@@ -602,6 +637,41 @@
         "medioPago",
         "minimo",
         "tope",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 25,
+      "tope": 15000,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        0,
+        6
+      ],
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-655",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "SGTO IDENTITÉ Exclusivo en sucursales. Pagando con Modo desde la APP SUPERVIELLE con tus tarjetas de crédito.",
+      "bancoId": 62,
+      "icono": "logo_supervielle2.png",
+      "textoOriginal": {
+        "textoDescuento": "25% DE DESCUENTO",
+        "observacion": "Tope Cartera Identité: $15.000 por usuario. Abonando con tarjetas de crédito desde la App Supervielle. Válido para el Sábado 07/11/2026 y Domingo 08/11/2026. Aplican exclusiones. Ver legales.",
+        "diasVigencia": "Sabado y Domingo"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "topePeriodo",
         "vigencia"
       ]
     },
@@ -741,12 +811,13 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 25,
-      "tope": null,
+      "valor": 20,
+      "tope": 10000,
       "topePeriodo": null,
       "minimo": null,
       "dias": [
-        4
+        0,
+        6
       ],
       "canal": "presencial",
       "acumulable": null,
@@ -754,20 +825,21 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-639",
+      "id": "coto-654",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "PLAN SUELDO  Exclusivo en sucursales. En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
-      "bancoId": 5,
-      "icono": "logo_icbc_1.png",
+      "medioTexto": "Exclusivo en sucursales. Pagando con Modo desde la APP SUPERVIELLE con tus tarjetas de crédito.",
+      "bancoId": 62,
+      "icono": "logo_supervielle2.png",
       "textoOriginal": {
-        "textoDescuento": "25% DE DESCUENTO",
-        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales. Valido para el 03/12/2026.",
-        "diasVigencia": "Jueves"
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Tope Cartera General : $10.000 por usuario. Abonando con tarjetas de crédito desde la App Supervielle. Válido para el Sábado 07/11/2026 y Domingo 08/11/2026. Aplican exclusiones. Ver legales.",
+        "diasVigencia": "Sabado y Domingo"
       },
       "aVerificar": [
         "medioPago",
         "minimo",
+        "topePeriodo",
         "vigencia"
       ]
     },
@@ -797,6 +869,39 @@
         "textoDescuento": "30% DE DESCUENTO",
         "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
         "diasVigencia": "Martes"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 15,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        5
+      ],
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-669",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. En un pago con tarjetas de débito.",
+      "bancoId": 0,
+      "icono": "logo_debito2.png",
+      "textoOriginal": {
+        "textoDescuento": "15% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+        "diasVigencia": "Viernes"
       },
       "aVerificar": [
         "medioPago",
@@ -1596,6 +1701,39 @@
       "topePeriodo": null,
       "minimo": null,
       "dias": [
+        1
+      ],
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "dia-prex-3uv2o0",
+      "tienda": "dia",
+      "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+      "medioTexto": "Prex",
+      "textoOriginal": {
+        "titulo": "Prex",
+        "terms": ""
+      },
+      "aVerificar": [
+        "medioPago",
+        "valor",
+        "tipo",
+        "tope",
+        "minimo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": null,
+      "valor": null,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
         3
       ],
       "canal": "ambos",
@@ -2048,13 +2186,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-cuenta-dni-11ltbvy",
+      "id": "dia-cuenta-dni-cbydt7",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Cuenta DNI",
       "textoOriginal": {
         "titulo": "Cuenta DNI 10%",
-        "terms": "PROMOCIÓN VÁLIDA LOS LUNES DE NOVIEMBRE DEL 2026 PARA COMPRAS REALIZADAS A TRAVÉS DE LA FUNCIONALIDAD \"PAGO CLAVE DNI\" DE LA APLICACIÓN CUENTA DNI EN LOS COMERCIOS ADHERIDOS BAJO EL NOMBRE DE “DIA” ADHERIDOS. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 10%. SIN TOPE DE REINTEGRO. SE DARÁ UN REINTEGRO QUE SE VERÁ REFLEJADO EN LOS MOVIMIENTOS DE LA CUENTA VINCULADA A CUENTA DNI AL MOMENTO DEL CONSUMO, DENTRO DE LOS 10 DÍAS HÁBILES SIGUIENTES DE REALIZADA LA COMPRA. EL BENEFICIO NO APLICA A CLIENTES QUE REGISTRAN ATRASO EN EL PAGO DE SUS OBLIGACIONES C"
+        "terms": "PROMOCIÓN VÁLIDA LOS LUNES DE DICIEMBRE DEL 2026 PARA COMPRAS REALIZADAS A TRAVÉS DE LA FUNCIONALIDAD \"PAGO CLAVE DNI\" DE LA APLICACIÓN CUENTA DNI EN LOS COMERCIOS ADHERIDOS BAJO EL NOMBRE DE “DIA” ADHERIDOS. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 10%. SIN TOPE DE REINTEGRO. SE DARÁ UN REINTEGRO QUE SE VERÁ REFLEJADO EN LOS MOVIMIENTOS DE LA CUENTA VINCULADA A CUENTA DNI AL MOMENTO DEL CONSUMO, DENTRO DE LOS 10 DÍAS HÁBILES SIGUIENTES DE REALIZADA LA COMPRA. EL BENEFICIO NO APLICA A CLIENTES QUE REGISTRAN ATRASO EN EL PAGO DE SUS OBLIGACIONES C"
       },
       "aVerificar": [
         "medioPago",
@@ -2078,13 +2216,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-cuenta-dni-eunits",
+      "id": "dia-cuenta-dni-1ou4a1b",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Cuenta DNI",
       "textoOriginal": {
         "titulo": "Cuenta DNI 5%",
-        "terms": "(*) PROMOCIÓN VÁLIDA LOS LUNES DE NOVIEMBRE DEL 2026 EN LOCALES “DÍA%” ADHERIDOS. BENEFICIO EXCLUSIVO PARA JUBILADOS QUE HAYAN PERCIBIDO SU HABER ENTRE EL 1° Y EL 31 DE OCTUBRE DEL 2026 EN BANCO PROVINCIA. SE OTORGARÁ UN 5% DE REINTEGRO ADICIONAL SOBRE EL VALOR DEL TICKET, CON UN TOPE DE REINTEGRO UNIFICADO DE $5.000 POR PERSONA Y POR SEMANA. “UNIFICADO” SIGNIFICA QUE EL TOPE APLICARÁ CONSIDERANDO EL TOTAL DE COMPRAS REALIZADAS POR CUENTA EN TODOS LOS LOCALES PARTICIPANTES. EL REINTEGRO SE ACREDITARÁ EN LA CUENTA VINCULADA A CUENTA DNI DENTRO DE LOS 10 DÍAS HÁBILES POSTERIORES A LA COMPRA. VÁL"
+        "terms": "(*) PROMOCIÓN VÁLIDA LOS LUNES DE DICIEMBRE 2026 EN LOCALES “DÍA%” ADHERIDOS. BENEFICIO EXCLUSIVO PARA JUBILADOS QUE HAYAN PERCIBIDO SU HABER ENTRE EL 1° Y EL 30 DE NOVIEMBRE DEL 2026 EN BANCO PROVINCIA. SE OTORGARÁ UN 5% DE REINTEGRO ADICIONAL SOBRE EL VALOR DEL TICKET, CON UN TOPE DE REINTEGRO UNIFICADO DE $5.000 POR PERSONA Y POR SEMANA. “UNIFICADO” SIGNIFICA QUE EL TOPE APLICARÁ CONSIDERANDO EL TOTAL DE COMPRAS REALIZADAS POR CUENTA EN TODOS LOS LOCALES PARTICIPANTES. EL REINTEGRO SE ACREDITARÁ EN LA CUENTA VINCULADA A CUENTA DNI DENTRO DE LOS 10 DÍAS HÁBILES POSTERIORES A LA COMPRA. VÁLID"
       },
       "aVerificar": [
         "medioPago",
