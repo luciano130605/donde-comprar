@@ -1,7 +1,7 @@
 {
   "revisar": true,
   "_aviso": "Generado automáticamente. No se usa en la web. Revisar con `npm run promos:revisar` y pasar a config/promos.json a mano.",
-  "generadoEl": "2026-12-06T20:36:05.145Z",
+  "generadoEl": "2026-12-08T01:41:18.079Z",
   "fuentes": [
     "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
     "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
@@ -509,41 +509,6 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 20,
-      "tope": null,
-      "topePeriodo": null,
-      "minimo": null,
-      "dias": [
-        0,
-        6
-      ],
-      "canal": "presencial",
-      "acumulable": null,
-      "vigenteDesde": null,
-      "vigenteHasta": null,
-      "verificadaEl": null,
-      "revisar": true,
-      "id": "coto-717",
-      "tienda": "coto",
-      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
-      "bancoId": 0,
-      "icono": "logo_mercadopago.png",
-      "textoOriginal": {
-        "textoDescuento": "20% DE DESCUENTO",
-        "observacion": "No válido para venta online (Coto Digital). Aplican exclusiones. Ver legal.",
-        "diasVigencia": "Sabado y Domingo"
-      },
-      "aVerificar": [
-        "medioPago",
-        "minimo",
-        "tope",
-        "vigencia"
-      ]
-    },
-    {
-      "medioPago": null,
-      "tipo": "porcentaje",
       "valor": 10,
       "tope": null,
       "topePeriodo": null,
@@ -637,41 +602,6 @@
         "medioPago",
         "minimo",
         "tope",
-        "vigencia"
-      ]
-    },
-    {
-      "medioPago": null,
-      "tipo": "porcentaje",
-      "valor": 25,
-      "tope": 15000,
-      "topePeriodo": null,
-      "minimo": null,
-      "dias": [
-        0,
-        6
-      ],
-      "canal": "presencial",
-      "acumulable": null,
-      "vigenteDesde": null,
-      "vigenteHasta": null,
-      "verificadaEl": null,
-      "revisar": true,
-      "id": "coto-655",
-      "tienda": "coto",
-      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "SGTO IDENTITÉ Exclusivo en sucursales. Pagando con Modo desde la APP SUPERVIELLE con tus tarjetas de crédito.",
-      "bancoId": 62,
-      "icono": "logo_supervielle2.png",
-      "textoOriginal": {
-        "textoDescuento": "25% DE DESCUENTO",
-        "observacion": "Tope Cartera Identité: $15.000 por usuario. Abonando con tarjetas de crédito desde la App Supervielle. Válido para el Sábado 07/11/2026 y Domingo 08/11/2026. Aplican exclusiones. Ver legales.",
-        "diasVigencia": "Sabado y Domingo"
-      },
-      "aVerificar": [
-        "medioPago",
-        "minimo",
-        "topePeriodo",
         "vigencia"
       ]
     },
@@ -805,41 +735,6 @@
       "aVerificar": [
         "medioPago",
         "minimo",
-        "vigencia"
-      ]
-    },
-    {
-      "medioPago": null,
-      "tipo": "porcentaje",
-      "valor": 20,
-      "tope": 10000,
-      "topePeriodo": null,
-      "minimo": null,
-      "dias": [
-        0,
-        6
-      ],
-      "canal": "presencial",
-      "acumulable": null,
-      "vigenteDesde": null,
-      "vigenteHasta": null,
-      "verificadaEl": null,
-      "revisar": true,
-      "id": "coto-654",
-      "tienda": "coto",
-      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
-      "medioTexto": "Exclusivo en sucursales. Pagando con Modo desde la APP SUPERVIELLE con tus tarjetas de crédito.",
-      "bancoId": 62,
-      "icono": "logo_supervielle2.png",
-      "textoOriginal": {
-        "textoDescuento": "20% DE DESCUENTO",
-        "observacion": "Tope Cartera General : $10.000 por usuario. Abonando con tarjetas de crédito desde la App Supervielle. Válido para el Sábado 07/11/2026 y Domingo 08/11/2026. Aplican exclusiones. Ver legales.",
-        "diasVigencia": "Sabado y Domingo"
-      },
-      "aVerificar": [
-        "medioPago",
-        "minimo",
-        "topePeriodo",
         "vigencia"
       ]
     },
