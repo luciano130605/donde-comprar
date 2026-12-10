@@ -1,7 +1,7 @@
 {
   "revisar": true,
   "_aviso": "Generado automáticamente. No se usa en la web. Revisar con `npm run promos:revisar` y pasar a config/promos.json a mano.",
-  "generadoEl": "2026-12-08T23:30:39.754Z",
+  "generadoEl": "2026-12-10T02:32:39.679Z",
   "fuentes": [
     "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
     "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
@@ -76,7 +76,7 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 15,
+      "valor": 20,
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
@@ -89,14 +89,14 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-659",
+      "id": "coto-660",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
       "bancoId": 0,
       "icono": "logo_comunidad.png",
       "textoOriginal": {
-        "textoDescuento": "15% DE DESCUENTO",
+        "textoDescuento": "20% DE DESCUENTO",
         "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
         "diasVigencia": "Miercoles"
       },
