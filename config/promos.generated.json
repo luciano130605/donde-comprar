@@ -1,7 +1,7 @@
 {
   "revisar": true,
   "_aviso": "Generado automáticamente. No se usa en la web. Revisar con `npm run promos:revisar` y pasar a config/promos.json a mano.",
-  "generadoEl": "2026-12-15T09:46:24.713Z",
+  "generadoEl": "2026-12-16T06:04:39.416Z",
   "fuentes": [
     "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
     "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
@@ -70,6 +70,40 @@
       "aVerificar": [
         "medioPago",
         "minimo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 20,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        3
+      ],
+      "canal": "online",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-661",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
+      "bancoId": 0,
+      "icono": "logo_comunidad.png",
+      "textoOriginal": {
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+        "diasVigencia": "Miercoles"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "tope",
         "vigencia"
       ]
     },
@@ -540,7 +574,7 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 15,
+      "valor": 20,
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
@@ -553,15 +587,15 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "coto-658",
+      "id": "coto-728",
       "tienda": "coto",
       "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
       "medioTexto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
       "bancoId": 0,
       "icono": "logo_comunidad.png",
       "textoOriginal": {
-        "textoDescuento": "15% DE DESCUENTO",
-        "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+        "textoDescuento": "20% DE DESCUENTO",
+        "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro. Vigencia para el 16/12/2026.",
         "diasVigencia": "Miercoles"
       },
       "aVerificar": [
@@ -1518,6 +1552,36 @@
       "aVerificar": [
         "medioPago",
         "minimo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 15,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": 35000,
+      "dias": [
+        3
+      ],
+      "canal": "ambos",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "dia-mercado-pago-1mfwvom",
+      "tienda": "dia",
+      "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
+      "medioTexto": "Mercado Pago",
+      "textoOriginal": {
+        "titulo": "MP  15%",
+        "terms": "MIÉRCOLES 16 Y 23 DE DICIEMBRE:\nQR:\nCAMPAÑA NÚMERO 14210693. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 14/12/2026 00:01 AL 27/12/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 500000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAGO”) EN LAS APPS DE MERCADO PAGO. EL BENEFICIO CONSISTE EN 15% EN PRODUCTOS O SERVICIOS SELECCIONADOS, EL LÍMITE DE DESCUE"
+      },
+      "aVerificar": [
+        "medioPago",
+        "tope",
         "vigencia"
       ]
     },
