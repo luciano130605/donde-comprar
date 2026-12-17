@@ -358,6 +358,18 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
     return () => window.removeEventListener('scroll', alScroll);
   }, []);
   const inputBusqueda = useRef(null);
+  // En la compu: "/" lleva a la búsqueda.
+  useEffect(() => {
+    const tecla = (e) => {
+      if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return;
+      const t = e.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      e.preventDefault();
+      inputBusqueda.current?.focus();
+    };
+    window.addEventListener('keydown', tecla);
+    return () => window.removeEventListener('keydown', tecla);
+  }, []);
   useEffect(() => {
     if (!avisoZona || avisoZona.startsWith('Buscando')) return;
     const t = setTimeout(() => setAvisoZona(''), 7000);
@@ -499,7 +511,7 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
     window.open('https://wa.me/?text=' + encodeURIComponent(lineas.join('\n')), '_blank', 'noopener');
   };
 
-  const filaProducto = (p) => {
+  const filaProducto = (p, enLista = false) => {
     // Precios con el mejor descuento de hoy aplicado; se ordena por el precio final.
     const ps = precios(p, tiendas)
       .map((x) => { const d = descuentoPara(x.t.id, x.v); return { ...x, ...d, fin: d.mejor ? d.mejor.final : x.v }; })
@@ -507,7 +519,7 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
     const top = ps[0];
     const dif = ps.length > 1 ? ps[ps.length - 1].fin - top.fin : 0;
     return (
-      <li key={p.ean} className="py-3.5">
+      <li key={p.ean} className={'py-3.5' + (enLista ? ' xl:border-b xl:border-borde' : '')}>
         <div className="flex items-start gap-3">
           {top ? <Avatar tienda={top.t} /> : <span className="h-10 w-10 shrink-0 rounded-full bg-panel" />}
           <div className="min-w-0 flex-1">
@@ -566,21 +578,70 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
       </li>
     );
   };
+  // Filtros: en el celu se abren con el botón; en la compu quedan fijos en la columna de la izquierda.
+  const filtros = (lateral) => (
+    <>
+      <div className={'grid gap-4 ' + (lateral ? '' : 'sm:grid-cols-3')}>
+        <label className="block text-sm font-semibold">Marca
+          <input list="lista-marcas" value={marca} onChange={(e) => setMarca(e.target.value)} placeholder="Ej: Arcor, Ilolay…" className={campo} />
+        </label>
+        <label className="block text-sm font-semibold">Precio máximo ($)
+          <input type="number" inputMode="numeric" min="0" step="100" value={maxPrecio} onChange={(e) => setMaxPrecio(e.target.value)} placeholder="Sin tope" className={campo} />
+        </label>
+        <Selector etiqueta="Ordenar por" valor={orden} opciones={OPCIONES_ORDEN} onCambio={setOrden} />
+      </div>
+      <fieldset>
+        <legend className="text-sm font-semibold">Supers</legend>
+        <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label="Qué hacer con los supers elegidos">
+          {[['solo', 'Mostrar solo estos supers'], ['ocultar', 'No mostrar estos supers']].map(([id, nombre]) => (
+            <button key={id} type="button" aria-pressed={modoTiendas === id} onClick={() => setModoTiendas(id)} className={chip(modoTiendas === id)}>{nombre}</button>
+          ))}
+        </div>
+        <p className="mt-2 text-xs text-apagado">
+          {modoTiendas === 'solo'
+            ? 'Solo se muestran los precios de los supers que elijas. Elegí uno o más.'
+            : 'Se muestran todos los supers menos los que elijas, y no aparecen productos que solo estén en esos.'}
+        </p>
+        <div className="mt-2 flex flex-wrap gap-2">
+          {todasTiendas.map((t) => <button key={t.id} type="button" aria-pressed={enTiendas.includes(t.id)} onClick={() => alternarTienda(t.id)} className={chip(enTiendas.includes(t.id)) + (modoTiendas === 'ocultar' && enTiendas.includes(t.id) ? ' line-through' : '')}>{t.nombre}</button>)}
+        </div>
+      </fieldset>
+      {hayFiltros && <div><button type="button" onClick={limpiarFiltros} className="text-sm font-bold underline underline-offset-4 hover:text-alerta">Quitar filtros</button></div>}
+    </>
+  );
   const irA = (v) => { setVista(v); window.scrollTo({ top: 0 }); };
 
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-32 sm:px-6">
+    <div className="mx-auto max-w-3xl px-4 pb-32 sm:px-6 lg:max-w-7xl lg:px-8 lg:pb-12">
       {escaneando && <Escaner onCerrar={() => setEscaneando(false)} onCodigo={(c) => { setConsulta(c); setEscaneando(false); }} />}
-      <header className="sticky top-0 z-20 -mx-4 bg-fondo px-4 pb-3 pt-3 sm:-mx-6 sm:px-6">
-        <div className="flex items-center gap-2">
+      <datalist id="lista-marcas">{marcas.map((m) => <option key={m} value={m} />)}</datalist>
+      <header className="sticky top-0 z-20 -mx-4 bg-fondo px-4 pb-3 pt-3 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8 lg:pt-4">
+        <div className="flex items-center gap-2 lg:gap-3">
+          <a href={import.meta.env.BASE_URL} className="hidden shrink-0 items-center gap-2.5 pr-3 lg:flex">
+            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-9 w-9" />
+            <span className="titulo text-lg leading-none">Comparador<br /><span className="text-apagado">de Súper</span></span>
+          </a>
           <label className="relative min-w-0 flex-1">
             <span className="sr-only">Buscar producto</span>
             <Icono n="buscar" className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-apagado" />
             <input ref={inputBusqueda} type="search" value={consulta} onChange={(e) => { setConsulta(e.target.value); if (vista !== 'productos') setVista('productos'); }} placeholder="Buscá un producto"
-              className="h-12 w-full rounded-2xl border border-borde bg-hoja pl-11 pr-4 font-semibold placeholder:font-semibold placeholder:text-apagado focus:border-primario" />
+              className="h-12 w-full rounded-2xl border border-borde bg-hoja pl-11 pr-4 font-semibold placeholder:font-semibold placeholder:text-apagado focus:border-primario lg:pr-12" />
+            {!consulta && <kbd aria-hidden="true" className="pointer-events-none absolute right-3 top-1/2 hidden h-6 min-w-6 -translate-y-1/2 items-center justify-center rounded-md border border-borde px-1.5 font-sans text-xs font-bold text-apagado lg:inline-flex">/</kbd>}
           </label>
+          <nav aria-label="Secciones" className="hidden h-12 shrink-0 rounded-2xl bg-panel p-1 lg:flex">
+            {[['productos', 'Precios', 'buscar'], ['descuentos', 'Descuentos', 'descuento']].map(([id, nombre, icono]) => (
+              <button key={id} type="button" aria-current={vista === id ? 'page' : undefined} onClick={() => irA(id)}
+                className={'inline-flex items-center gap-2 rounded-xl px-4 text-sm font-bold transition-colors ' + (vista === id ? 'bg-hoja text-suave-texto shadow-sm' : 'text-apagado hover:text-texto')}>
+                <Icono n={icono} className="h-4.5 w-4.5" />{nombre}
+              </button>
+            ))}
+          </nav>
+          <button type="button" onClick={() => { setEscaneando(true); if (vista !== 'productos') setVista('productos'); }}
+            className="hidden h-12 shrink-0 items-center gap-2 rounded-2xl bg-primario px-4 text-sm font-bold text-primario-texto transition-opacity hover:opacity-90 lg:inline-flex">
+            <Icono n="codigo" className="h-5 w-5" />Escanear
+          </button>
           <button type="button" onClick={() => { setFiltrosAbiertos((v) => !v); if (vista !== 'productos') setVista('productos'); }} aria-expanded={filtrosAbiertos} aria-label={hayFiltros ? 'Filtros (activos)' : 'Filtros'}
-            className="relative inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primario text-primario-texto">
+            className="relative inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primario text-primario-texto lg:hidden">
             <Icono n="filtros" className="h-5 w-5" />
             {hayFiltros && <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-fondo bg-primario" />}
           </button>
@@ -601,41 +662,35 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
       )}
 
       {vista === 'productos' && (
-        <section aria-label="Productos">
-          {filtrosAbiertos && (
-            <div className={tarjeta + ' mb-4 grid gap-4 p-4'}>
-              <div className="grid gap-4 sm:grid-cols-3">
-                <label className="block text-sm font-semibold">Marca
-                  <input list="lista-marcas" value={marca} onChange={(e) => setMarca(e.target.value)} placeholder="Ej: Arcor, Ilolay…" className={campo} />
-                  <datalist id="lista-marcas">{marcas.map((m) => <option key={m} value={m} />)}</datalist>
-                </label>
-                <label className="block text-sm font-semibold">Precio máximo ($)
-                  <input type="number" inputMode="numeric" min="0" step="100" value={maxPrecio} onChange={(e) => setMaxPrecio(e.target.value)} placeholder="Sin tope" className={campo} />
-                </label>
-                <Selector etiqueta="Ordenar por" valor={orden} opciones={OPCIONES_ORDEN} onCambio={setOrden} />
-              </div>
-              <fieldset>
-                <legend className="text-sm font-semibold">Supers</legend>
-                <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label="Qué hacer con los supers elegidos">
-                  {[['solo', 'Mostrar solo estos supers'], ['ocultar', 'No mostrar estos supers']].map(([id, nombre]) => (
-                    <button key={id} type="button" aria-pressed={modoTiendas === id} onClick={() => setModoTiendas(id)} className={chip(modoTiendas === id)}>{nombre}</button>
+        <section aria-label="Productos" className="lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)] lg:items-start lg:gap-8">
+          <aside className="sin-barra hidden lg:sticky lg:top-[8.75rem] lg:block lg:max-h-[calc(100dvh-9.75rem)] lg:overflow-y-auto lg:pb-4">
+            {hayRubros && (
+              <nav aria-label="Rubros">
+                <h2 className="px-3 pb-2 text-xs font-semibold uppercase tracking-wide text-apagado">Rubros</h2>
+                <ul className="grid gap-0.5">
+                  {[['todos', 'Todos', baseRes.length], ...RUBROS.filter((r) => conteoRubros.get(r) || r === rubro).map((r) => [r, r, conteoRubros.get(r) || 0])].map(([id, nombre, n]) => (
+                    <li key={id}>
+                      <button type="button" aria-pressed={rubro === id} onClick={() => { setRubro(id); window.scrollTo({ top: 0 }); }}
+                        className={'flex h-10 w-full items-center gap-2.5 rounded-xl px-3 text-left text-sm font-semibold transition-colors ' + (rubro === id ? 'bg-primario text-primario-texto' : 'text-texto hover:bg-panel')}>
+                        <Icono n={id === 'todos' ? 'Otros' : id} className="h-4.5 w-4.5 shrink-0 opacity-80" />
+                        <span className="min-w-0 flex-1 truncate">{nombre}</span>
+                        <span className="text-xs font-medium tabular-nums opacity-70">{n.toLocaleString('es-AR')}</span>
+                      </button>
+                    </li>
                   ))}
-                </div>
-                <p className="mt-2 text-xs text-apagado">
-                  {modoTiendas === 'solo'
-                    ? 'Solo se muestran los precios de los supers que elijas. Elegí uno o más.'
-                    : 'Se muestran todos los supers menos los que elijas, y no aparecen productos que solo estén en esos.'}
-                </p>
-                <div className="mt-2 flex flex-wrap gap-2">
-                  {todasTiendas.map((t) => <button key={t.id} type="button" aria-pressed={enTiendas.includes(t.id)} onClick={() => alternarTienda(t.id)} className={chip(enTiendas.includes(t.id)) + (modoTiendas === 'ocultar' && enTiendas.includes(t.id) ? ' line-through' : '')}>{t.nombre}</button>)}
-                </div>
-              </fieldset>
-              {hayFiltros && <div><button type="button" onClick={limpiarFiltros} className="text-sm font-bold underline underline-offset-4 hover:text-alerta">Quitar filtros</button></div>}
+                </ul>
+              </nav>
+            )}
+            <div className={tarjeta + ' mt-5 grid gap-4 p-4'}>
+              <h2 className="text-xs font-semibold uppercase tracking-wide text-apagado">Filtros</h2>
+              {filtros(true)}
             </div>
-          )}
+          </aside>
+          <div className="min-w-0">
+          {filtrosAbiertos && <div className={tarjeta + ' mb-4 grid gap-4 p-4 lg:hidden'}>{filtros(false)}</div>}
 
           {hayRubros && (
-            <nav aria-label="Rubros" className="sin-barra -mx-4 mb-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+            <nav aria-label="Rubros" className="sin-barra -mx-4 mb-4 overflow-x-auto px-4 sm:mx-0 sm:px-0 lg:hidden">
               <ul className="flex gap-2">
                 {[['todos', 'Todos', baseRes.length], ...RUBROS.filter((r) => conteoRubros.get(r) || r === rubro).map((r) => [r, r, conteoRubros.get(r) || 0])].map(([id, nombre, n]) => (
                   <li key={id} className="shrink-0">
@@ -650,7 +705,7 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
           )}
 
           {agrupar ? (
-            <div className="grid gap-4">
+            <div className="grid gap-4 xl:grid-cols-2 xl:items-start">
               {grupos.map((g) => (
                 <section key={g.rubro} className={tarjeta + ' p-3 sm:p-4'}>
                   <header className="flex items-center gap-3 border-b border-borde pb-3">
@@ -658,7 +713,7 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
                     <h2 className="text-sm font-semibold uppercase tracking-wide">{g.rubro}</h2>
                     <span className="ml-auto rounded-full bg-panel px-2.5 py-0.5 text-sm font-bold tabular-nums">{g.total.toLocaleString('es-AR')}</span>
                   </header>
-                  <ul className="divide-y divide-borde">{g.items.map(filaProducto)}</ul>
+                  <ul className="divide-y divide-borde">{g.items.map((p) => filaProducto(p))}</ul>
                   {g.total > g.items.length && (
                     <button type="button" onClick={() => { setRubro(g.rubro); window.scrollTo({ top: 0 }); }} className="mt-1 flex h-11 w-full items-center justify-center gap-1.5 rounded-2xl bg-suave font-bold text-suave-texto transition-opacity hover:opacity-85">
                       Ver más {g.rubro}
@@ -666,7 +721,7 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
                   )}
                 </section>
               ))}
-              {!grupos.length && <p className={tarjeta + ' p-6 text-apagado'}>Ningún producto coincide con los filtros. Probá con menos filtros.</p>}
+              {!grupos.length && <p className={tarjeta + ' p-6 text-apagado xl:col-span-2'}>Ningún producto coincide con los filtros. Probá con menos filtros.</p>}
             </div>
           ) : (
             <section className={tarjeta + ' p-3 sm:p-4'}>
@@ -674,7 +729,7 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
                 <h2 className="min-w-0 truncate text-sm font-semibold uppercase tracking-wide">{rubro !== 'todos' ? rubro : buscando ? `Resultados para «${consulta}»` : 'Productos'}</h2>
                 <span className="ml-auto rounded-full bg-panel px-2.5 py-0.5 text-sm font-bold tabular-nums" aria-live="polite">{resultados.length.toLocaleString('es-AR')}</span>
               </header>
-              <ul className="divide-y divide-borde">{mostrados.map(filaProducto)}</ul>
+              <ul className="divide-y divide-borde xl:grid xl:grid-cols-2 xl:gap-x-10 xl:divide-y-0">{mostrados.map((p) => filaProducto(p, true))}</ul>
               {!resultados.length && porCodigo && (
                 <div className="px-1 py-8">
                   <p className="font-semibold">No encontramos el código {consultaDif.trim()} en {zona}.</p>
@@ -696,15 +751,18 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
               )}
             </section>
           )}
+          </div>
         </section>
       )}
 
       {vista === 'descuentos' && (
-        <section aria-label="Descuentos" className="grid gap-4">
-          <div className={tarjeta + ' p-4'}>
+        <section aria-label="Descuentos" className="grid gap-4 lg:grid-cols-2 lg:items-start xl:grid-cols-3">
+          <div className={tarjeta + ' p-4 lg:col-span-full lg:flex lg:items-end lg:justify-between lg:gap-6'}>
+            <div>
             <h2 className="titulo text-xl">Descuentos de {cuandoDescuento}</h2>
             <p className="mt-1 text-sm text-apagado">Con bancos, billeteras y tarjetas: qué súper, con qué medio de pago, mínimo y tope.</p>
-            <div className="mt-4 flex flex-wrap items-end gap-3">
+            </div>
+            <div className="mt-4 flex flex-wrap items-end gap-3 lg:mt-0 lg:shrink-0">
               <Selector etiqueta="Día de la compra" className="w-44" valor={pagos.dia}
                 opciones={[{ value: 'hoy', label: `Hoy (${NOMBRES_DIA[hoy.getDay()]})` }, ...NOMBRES_DIA.map((n, i) => ({ value: String(i), label: mayus(n) }))]}
                 onCambio={(v) => setPagos((p) => ({ ...p, dia: v }))} />
@@ -726,8 +784,8 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
               <ul className="divide-y divide-borde">{reglas.map((r) => <FilaDescuento key={r.id} r={r} hoy={hoy} />)}</ul>
             </section>
           ))}
-          {!conPromo.length && <p className={tarjeta + ' p-6 text-apagado'}>No hay descuentos leídos para ese día y canal.</p>}
-          <p className="px-1 text-xs text-apagado">
+          {!conPromo.length && <p className={tarjeta + ' p-6 text-apagado lg:col-span-full'}>No hay descuentos leídos para ese día y canal.</p>}
+          <p className="px-1 text-xs text-apagado lg:col-span-full">
             {leidoEl && `Leídos de las webs de Coto y Día el ${leidoEl}. `}Aplican condiciones y exclusiones: confirmalos en el súper antes de pagar.
             {hoyPorTienda.some((x) => !x.reglas.length) && ` Sin datos: ${hoyPorTienda.filter((x) => !x.reglas.length).map((x) => x.t.nombre).join(', ')} (publican sus promos como imágenes).`}
           </p>
@@ -740,7 +798,7 @@ function Tablero({ datos, zonas, zonaId, onZona, cargandoZona }) {
         <span className="mt-1 block">El precio «con descuento» es una estimación para ese producto solo, con el mayor descuento del día elegido en Descuentos (cualquier medio de pago, respetando mínimo y tope). Confirmá condiciones y exclusiones en el súper.</span>
       </footer>
 
-      <div className="caja pointer-events-none fixed inset-x-0 bottom-4 z-30 flex justify-center px-4">
+      <div className="caja pointer-events-none fixed inset-x-0 bottom-4 z-30 flex justify-center px-4 lg:hidden">
         <div className={'transition-transform duration-300 ease-out motion-reduce:transition-none ' + (barraOculta ? 'translate-y-[3.75rem]' : '')}>
         <nav aria-label="Secciones" className="pointer-events-auto flex gap-1 rounded-full border border-borde bg-panel/90 p-1.5 shadow-xl shadow-[#392654]/20 backdrop-blur-md">
           {[['productos', 'Precios', 'buscar'], null, ['descuentos', 'Descuentos', 'descuento']].map((it) => it ? (
