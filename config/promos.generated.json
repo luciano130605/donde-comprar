@@ -1,7 +1,7 @@
 {
   "revisar": true,
   "_aviso": "Generado automáticamente. No se usa en la web. Revisar con `npm run promos:revisar` y pasar a config/promos.json a mano.",
-  "generadoEl": "2026-12-22T19:11:40.898Z",
+  "generadoEl": "2026-12-23T19:23:09.531Z",
   "fuentes": [
     "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
     "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
@@ -76,7 +76,7 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 15,
+      "valor": 20,
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
@@ -96,7 +96,7 @@
       "bancoId": 0,
       "icono": "logo_comunidad.png",
       "textoOriginal": {
-        "textoDescuento": "15% DE DESCUENTO",
+        "textoDescuento": "20% DE DESCUENTO",
         "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
         "diasVigencia": "Miercoles"
       },
@@ -574,7 +574,7 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 15,
+      "valor": 20,
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
@@ -594,7 +594,7 @@
       "bancoId": 0,
       "icono": "logo_comunidad.png",
       "textoOriginal": {
-        "textoDescuento": "15% DE DESCUENTO",
+        "textoDescuento": "20% DE DESCUENTO",
         "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
         "diasVigencia": "Miercoles"
       },
@@ -1098,6 +1098,39 @@
         "textoDescuento": "20% DE DESCUENTO",
         "observacion": "Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
         "diasVigencia": "Martes"
+      },
+      "aVerificar": [
+        "medioPago",
+        "minimo",
+        "vigencia"
+      ]
+    },
+    {
+      "medioPago": null,
+      "tipo": "porcentaje",
+      "valor": 30,
+      "tope": null,
+      "topePeriodo": null,
+      "minimo": null,
+      "dias": [
+        3
+      ],
+      "canal": "presencial",
+      "acumulable": null,
+      "vigenteDesde": null,
+      "vigenteHasta": null,
+      "verificadaEl": null,
+      "revisar": true,
+      "id": "coto-731",
+      "tienda": "coto",
+      "fuente": "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
+      "medioTexto": "Exclusivo en sucursales. Pagando con QR Mastercard  desde la app de del banco o app MODO",
+      "bancoId": 17,
+      "icono": "logo_comafi2.png",
+      "textoOriginal": {
+        "textoDescuento": "30% DE DESCUENTO",
+        "observacion": "Sin tope de reintegro.  Aplican exclusiones. Ver legal.",
+        "diasVigencia": "Miercoles"
       },
       "aVerificar": [
         "medioPago",
