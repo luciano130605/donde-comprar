@@ -1,7 +1,7 @@
 {
   "revisar": true,
   "_aviso": "Generado automáticamente. No se usa en la web. Revisar con `npm run promos:revisar` y pasar a config/promos.json a mano.",
-  "generadoEl": "2026-12-29T20:09:12.803Z",
+  "generadoEl": "2026-12-31T00:25:40.190Z",
   "fuentes": [
     "https://www.coto.com.ar/rest/model/atg/actors/cProfileActor/getPromocionesMulticanal",
     "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
@@ -1593,39 +1593,6 @@
       "medioPago": null,
       "tipo": null,
       "valor": null,
-      "tope": 20000,
-      "topePeriodo": "transaccion",
-      "minimo": null,
-      "dias": [
-        6
-      ],
-      "canal": "ambos",
-      "acumulable": null,
-      "vigenteDesde": null,
-      "vigenteHasta": null,
-      "verificadaEl": null,
-      "revisar": true,
-      "id": "dia-banco-provincia-19xe3al",
-      "tienda": "dia",
-      "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-      "medioTexto": "Banco Provincia",
-      "textoOriginal": {
-        "titulo": "Banco Provincia",
-        "terms": "(*) CFTNA: 0,00% (Costo Financiero Total Nominal Anual) (*) COSTO FINANCIERO TOTAL NOMINAL ANUAL (CFTNA) 0,00%. INTERÉS: TASA NOMINAL ANUAL (TNA) 0,00%. TASA EFECTIVA ANUAL (TEA) 0,00%. PROMOCIÓN VÁLIDA LOS SABADOS 19 Y 26 DE DICIEMBRE DEL 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE 25% DE REINTEGRO PARA COMPRAS EN UN PAGO REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA Y MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). "
-      },
-      "aVerificar": [
-        "medioPago",
-        "valor",
-        "tipo",
-        "minimo",
-        "vigencia"
-      ],
-      "notas": "El texto legal menciona varios porcentajes (0,00, 25%): elegir el que corresponde."
-    },
-    {
-      "medioPago": null,
-      "tipo": null,
-      "valor": null,
       "tope": null,
       "topePeriodo": null,
       "minimo": null,
@@ -1652,36 +1619,6 @@
         "tipo",
         "tope",
         "minimo",
-        "vigencia"
-      ]
-    },
-    {
-      "medioPago": null,
-      "tipo": "porcentaje",
-      "valor": 15,
-      "tope": null,
-      "topePeriodo": null,
-      "minimo": 35000,
-      "dias": [
-        3
-      ],
-      "canal": "ambos",
-      "acumulable": null,
-      "vigenteDesde": null,
-      "vigenteHasta": null,
-      "verificadaEl": null,
-      "revisar": true,
-      "id": "dia-mercado-pago-1mfwvom",
-      "tienda": "dia",
-      "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-      "medioTexto": "Mercado Pago",
-      "textoOriginal": {
-        "titulo": "MP  15%",
-        "terms": "MIÉRCOLES 16 Y 23 DE DICIEMBRE:\nQR:\nCAMPAÑA NÚMERO 14210693. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 14/12/2026 00:01 AL 27/12/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 500000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAGO”) EN LAS APPS DE MERCADO PAGO. EL BENEFICIO CONSISTE EN 15% EN PRODUCTOS O SERVICIOS SELECCIONADOS, EL LÍMITE DE DESCUE"
-      },
-      "aVerificar": [
-        "medioPago",
-        "tope",
         "vigencia"
       ]
     },
@@ -1737,7 +1674,7 @@
       "medioTexto": "Modo, Modo",
       "textoOriginal": {
         "titulo": "20% - MODO",
-        "terms": "*ESTE BENEFICIO ES ACUMULABLE CON OTRAS PROMOCIONES QUE APLIQUEN PAGANDO CON MODO.\nTOPE DE REINTEGRO $20.000 POR BANCO, POR MES PARA COMPRAS MAYORES O IGUALES A $35.000. EL REINTEGRO SE ACREDITARÁ ÚNICAMENTE A AQUELLOS USUARIOS QUE SEAN TITULARES DE UNA CUENTA BANCARIA EN LA ENTIDAD EMISORA DE LA TARJETA CON LA QUE REALIZA EL PAGO. NO OLVIDES ASOCIARLA SI USAS LA APP MODO. VÁLIDO LOS DÍAS VIERNES Y SÁBADO DEL 01/11/2026 AL 31/12/2026. APLICA PARA BANCOS Y COMERCIOS ADHERIDOS. MODO CONTACTLESS (NFC) DISPONIBLE SÓLO EN DISPOSITIVOS ANDROID. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLIC"
+        "terms": "*ESTE BENEFICIO ES ACUMULABLE CON OTRAS PROMOCIONES QUE APLIQUEN PAGANDO CON MODO.\nTOPE DE REINTEGRO $20.000 POR BANCO, POR MES PARA COMPRAS MAYORES O IGUALES A $35.000. EL REINTEGRO SE ACREDITARÁ ÚNICAMENTE A AQUELLOS USUARIOS QUE SEAN TITULARES DE UNA CUENTA BANCARIA EN LA ENTIDAD EMISORA DE LA TARJETA CON LA QUE REALIZA EL PAGO. NO OLVIDES ASOCIARLA SI USAS LA APP MODO. VÁLIDO LOS DÍAS VIERNES Y SÁBADO DEL 01/01/2027 AL 31/01/2027. APLICA PARA BANCOS Y COMERCIOS ADHERIDOS. MODO CONTACTLESS (NFC) DISPONIBLE SÓLO EN DISPOSITIVOS ANDROID. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLIC"
       },
       "aVerificar": [
         "medioPago",
@@ -1851,13 +1788,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-visa-u5qevc",
+      "id": "dia-visa-bi21d6",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Visa, Master Card, Cabal, American Express, Visa",
       "textoOriginal": {
         "titulo": "3CSI TC",
-        "terms": "CARTERA DE CONSUMO. PROMOCIÓN VÁLIDA PARA TODOS LOS DÍAS SÁBADO DEL 01/01/2026 AL 31/12/2026 EN TODAS LAS TIENDAS DIA Y WWW.DIAONLINE.COM.AR. PLAN 3 CUOTAS SIN INTERÉS CON LAS TARJETAS VISA, MASTERCARD, AMERICAN EXPRESS Y CABAL EMITIDAS EN LA REPÚBLICA ARGENTINA. EXCLUYE TARJETAS MASTERCARD CENCOSUD. VÁLIDO PARA COMPRAS CON TARJETA FÍSICA. DIA ARGENTINA S.A., DOMICILIO AV. RIVADAVIA 8875 1° PISO, CIUDAD AUTÓNOMA DE BUENOS AIRES, CUIT: 30-68584975-1.  TEM: 0,00% - TNA: 0,00% - TEA: 0,00% - CFTNA: 0,00%"
+        "terms": "CARTERA DE CONSUMO. PROMOCIÓN VÁLIDA PARA TODOS LOS DÍAS SÁBADO DEL 01/01/2027 AL 31/03/2027 EN TODAS LAS TIENDAS DIA Y WWW.DIAONLINE.COM.AR. PLAN 3 CUOTAS SIN INTERÉS CON LAS TARJETAS VISA, MASTERCARD, AMERICAN EXPRESS Y CABAL EMITIDAS EN LA REPÚBLICA ARGENTINA. EXCLUYE TARJETAS MASTERCARD CENCOSUD. VÁLIDO PARA COMPRAS CON TARJETA FÍSICA. DIA ARGENTINA S.A., DOMICILIO AV. RIVADAVIA 8875 1° PISO, CIUDAD AUTÓNOMA DE BUENOS AIRES, CUIT: 30-68584975-1.  TEM: 0,00% - TNA: 0,00% - TEA: 0,00% - CFTNA: 0,00%"
       },
       "aVerificar": [
         "medioPago",
@@ -2008,37 +1945,6 @@
     {
       "medioPago": null,
       "tipo": "porcentaje",
-      "valor": 50,
-      "tope": 25000,
-      "topePeriodo": "mes",
-      "minimo": null,
-      "dias": [
-        0,
-        6
-      ],
-      "canal": "presencial",
-      "acumulable": null,
-      "vigenteDesde": null,
-      "vigenteHasta": null,
-      "verificadaEl": null,
-      "revisar": true,
-      "id": "dia-banco-entre-rios-102ki6u",
-      "tienda": "dia",
-      "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-      "medioTexto": "Banco Entre Rios",
-      "textoOriginal": {
-        "titulo": "Banco Entre Rios",
-        "terms": "VÁLIDO PARA CARTERA DE CONSUMO. VIGENCIA: TODOS LOS DÍAS SÁBADOS Y DOMINGOS DESDE EL 01/11/2026 HASTA EL 30/11/2026 INCLUSIVE, ABONANDO CON TARJETAS DE CRÉDITO VISA ASOCIADA A UNA CUENTA EMITIDAS POR EL BANCO DE ENTRE RIOS S.A., SIN CONTACTO DESDE EL CELULAR (VÍA NFC) A TRAVÉS DE APPLE PAY Y GOOGLE PAY. BENEFICIO: QUIEN REALICE EXITOSAMENTE UN PAGO SIN CONTACTO, CON UNA TARJETA DE CRÉDITO VISA ASOCIADA A UNA CUENTA (CUENTA SIMPLE, CUENTA PLUS, CUENTA PREFERENCIAL, CUENTA EXCELLENCE, CUENTA EMPRENDEDORES Y CUENTA EMPRENDEDORES PLUS) A TRAVÉS DE LAS BILLETERAS NFC, RECIBIRÁ UN DESCUENTO DEL 50% "
-      },
-      "aVerificar": [
-        "medioPago",
-        "minimo",
-        "vigencia"
-      ]
-    },
-    {
-      "medioPago": null,
-      "tipo": "porcentaje",
       "valor": 40,
       "tope": null,
       "topePeriodo": null,
@@ -2082,13 +1988,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-cuenta-dni-1q904wp",
+      "id": "dia-cuenta-dni-acf5w0",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Cuenta DNI",
       "textoOriginal": {
         "titulo": "Cuenta Dni  Visa",
-        "terms": "PROMOCIÓN VÁLIDA TODOS LOS LUNES COMPRENDIDOS ENTRE EL 1 DE OCTUBRE Y EL 31 DE DICIEMBRE DE 2026, AMBAS FECHAS INCLUSIVE. 20% DE REINTEGRO, SIN TOPE, PARA LAS COMPRAS REALIZADAS DE MANERA PRESENCIAL A TRAVÉS DE CUENTA DNI CON TECNOLOGÍA SIN CONTACTO (NFC) UTILIZANDO TARJETAS VISA, EN LOCALES ADHERIDOS DE “SUPERMERCADOS DÍA%”. LA MODALIDAD DE PAGO MEDIANTE TECNOLOGÍA SIN CONTACTO (NFC) SERÁ VÁLIDA\nÚNICAMENTE PARA TARJETAS VISA CRÉDITO HABILITADAS EN CUENTA DNI Y DISPONIBLES EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. LOS LOCALES ADHERIDOS PARTICIPANTES PODRÁN CONSULTARSE EN WWW.BANCOPROVINCI"
+        "terms": "PROMOCIÓN VÁLIDA TODOS LOS LUNES COMPRENDIDOS ENTRE EL 1 DE ENERO Y EL 31 DE MARZO DE 2027, AMBAS FECHAS INCLUSIVE. 20% DE REINTEGRO, SIN TOPE, PARA LAS COMPRAS REALIZADAS DE MANERA PRESENCIAL A TRAVÉS DE CUENTA DNI CON TECNOLOGÍA SINCONTACTO (NFC) UTILIZANDO TARJETAS VISA CRÉDITO, EN LOCALESADHERIDOS DE “SUPERMERCADOS DÍA%”. LA MODALIDAD DE PAGOMEDIANTE TECNOLOGÍA SIN CONTACTO (NFC) SERÁ VÁLIDAÚNICAMENTE PARA TARJETAS VISA CRÉDITO HABILITADAS EN CUENTADNI Y DISPONIBLES EN DISPOSITIVOS CON SISTEMA OPERATIVOANDROID. LOS LOCALES ADHERIDOS PARTICIPANTES PODRÁNCONSULTARSE EN WWW.BANCOPROVINCIA.COM"
       },
       "aVerificar": [
         "medioPago",
@@ -2112,13 +2018,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-cuenta-dni-cbydt7",
+      "id": "dia-cuenta-dni-qfun76",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Cuenta DNI",
       "textoOriginal": {
         "titulo": "Cuenta DNI 10%",
-        "terms": "PROMOCIÓN VÁLIDA LOS LUNES DE DICIEMBRE DEL 2026 PARA COMPRAS REALIZADAS A TRAVÉS DE LA FUNCIONALIDAD \"PAGO CLAVE DNI\" DE LA APLICACIÓN CUENTA DNI EN LOS COMERCIOS ADHERIDOS BAJO EL NOMBRE DE “DIA” ADHERIDOS. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 10%. SIN TOPE DE REINTEGRO. SE DARÁ UN REINTEGRO QUE SE VERÁ REFLEJADO EN LOS MOVIMIENTOS DE LA CUENTA VINCULADA A CUENTA DNI AL MOMENTO DEL CONSUMO, DENTRO DE LOS 10 DÍAS HÁBILES SIGUIENTES DE REALIZADA LA COMPRA. EL BENEFICIO NO APLICA A CLIENTES QUE REGISTRAN ATRASO EN EL PAGO DE SUS OBLIGACIONES C"
+        "terms": "PROMOCIÓN VÁLIDA LOS LUNES DE ENERO DEL 2027 PARA COMPRAS REALIZADAS A TRAVÉS DE LA FUNCIONALIDAD”;PAGO CLAVE DNI”; DE LA APLICACIÓN CUENTA DNI EN LOS COMERCIOS ADHERIDOS BAJO EL NOMBRE DE“DIA” ADHERIDOS. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR ENWWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 10%. SIN TOPE DE REINTEGRO. SE DARÁ UNREINTEGRO QUE SE VERÁ REFLEJADO EN LOS MOVIMIENTOS DE LA CUENTA VINCULADA A CUENTA DNI ALMOMENTO DEL CONSUMO, DENTRO DE LOS 10 DÍAS HÁBILES SIGUIENTES DE REALIZADA LA COMPRA. ELBENEFICIO NO APLICA A CLIENTES QUE REGISTRAN ATRASO EN EL PAGO DE SUS OBLIGACIONES CON EL BA"
       },
       "aVerificar": [
         "medioPago",
@@ -2142,13 +2048,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-cuenta-dni-1ou4a1b",
+      "id": "dia-cuenta-dni-1gl4jbv",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Cuenta DNI",
       "textoOriginal": {
         "titulo": "Cuenta DNI 5%",
-        "terms": "(*) PROMOCIÓN VÁLIDA LOS LUNES DE DICIEMBRE 2026 EN LOCALES “DÍA%” ADHERIDOS. BENEFICIO EXCLUSIVO PARA JUBILADOS QUE HAYAN PERCIBIDO SU HABER ENTRE EL 1° Y EL 30 DE NOVIEMBRE DEL 2026 EN BANCO PROVINCIA. SE OTORGARÁ UN 5% DE REINTEGRO ADICIONAL SOBRE EL VALOR DEL TICKET, CON UN TOPE DE REINTEGRO UNIFICADO DE $5.000 POR PERSONA Y POR SEMANA. “UNIFICADO” SIGNIFICA QUE EL TOPE APLICARÁ CONSIDERANDO EL TOTAL DE COMPRAS REALIZADAS POR CUENTA EN TODOS LOS LOCALES PARTICIPANTES. EL REINTEGRO SE ACREDITARÁ EN LA CUENTA VINCULADA A CUENTA DNI DENTRO DE LOS 10 DÍAS HÁBILES POSTERIORES A LA COMPRA. VÁLID"
+        "terms": "(*) PROMOCIÓN VÁLIDA LOS LUNES DE ENERO DEL 2027 EN LOCALES “DÍA%” ADHERIDOS.BENEFICIO EXCLUSIVO PARA JUBILADOS QUE HAYAN PERCIBIDO SU HABER ENTRE EL 1° Y EL31 DE DICIEMBRE DEL 2026 EN BANCO PROVINCIA. SE OTORGARÁ UN 5% DE REINTEGROADICIONAL SOBRE EL VALOR DEL TICKET, CON UN TOPE DE REINTEGRO UNIFICADO DE $5.000POR PERSONA Y POR SEMANA. “UNIFICADO” SIGNIFICA QUE EL TOPE APLICARÁCONSIDERANDO EL TOTAL DE COMPRAS REALIZADAS POR CUENTA EN TODOS LOS LOCALESPARTICIPANTES. EL REINTEGRO SE ACREDITARÁ EN LA CUENTA VINCULADA A CUENTA DNIDENTRO DE LOS 10 DÍAS HÁBILES POSTERIORES A LA COMPRA. VÁLIDO ÚNICA"
       },
       "aVerificar": [
         "medioPago",
@@ -2173,13 +2079,13 @@
       "vigenteHasta": null,
       "verificadaEl": null,
       "revisar": true,
-      "id": "dia-tarjeta-ba-3d3gux",
+      "id": "dia-tarjeta-ba-mg5tnk",
       "tienda": "dia",
       "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
       "medioTexto": "Tarjeta BA",
       "textoOriginal": {
         "titulo": "Ciudadania Portena",
-        "terms": "PROMOCIÓN VIGENTE DESDE EL 01/01/2026 AL 31/12/2026 INCLUSIVE EN LOS SUPERMERCADOS DIA DE LA CIUDAD AUTONÓMA DE BUENOS AIRES PARA COMPRAS REALIZADAS LOS DÍAS LUNES Y JUEVES. VÁLIDA PARA TARJETA PRECARGADA SOCIAL PERTENECIENTE AL PROGRAMA CIUDADANÍA PORTEÑA DEL GOBIERNO DE LA CIUDAD DE BUENOS AIRES. SE OTORGARÁ 15% DE REINTEGRO POR EL TOTAL DE LA COMPRA SIN TOPE DE REINTEGRO. EL REINTEGRO SE REALIZARÁ EN LA TARJETA DENTRO DE LOS SIGUIENTES 10 DÍAS HÁBILES. SERÁ CONDICIÓN ESENCIAL, AL MOMENTO DE EFECTUAR EL REINTEGRO, QUE LA TARJETA SE ENCUENTRE VIGENTE Y EN ESTADO DE CUMPLIMIENTO NORMAL. LA PRE"
+        "terms": "PROMOCIÓN VIGENTE DESDE EL 01/01/2027 AL 28/02/2027 INCLUSIVE EN LOS SUPERMERCADOS DIA DE LA CIUDAD AUTONÓMA DE BUENOS AIRES PARA COMPRAS REALIZADAS LOS DÍAS LUNES Y JUEVES. VÁLIDA PARA TARJETA PRECARGADA SOCIAL PERTENECIENTE AL PROGRAMA CIUDADANÍA PORTEÑA DEL GOBIERNO DE LA CIUDAD DE BUENOS AIRES. SE OTORGARÁ 15% DE REINTEGRO POR EL TOTAL DE LA COMPRA SIN TOPE DE REINTEGRO. EL REINTEGRO SE REALIZARÁ EN LA TARJETA DENTRO DE LOS SIGUIENTES 10 DÍAS HÁBILES. SERÁ CONDICIÓN ESENCIAL, AL MOMENTO DE EFECTUAR EL REINTEGRO, QUE LA TARJETA SE ENCUENTRE VIGENTE Y EN ESTADO DE CUMPLIMIENTO NORMAL. LA PRE"
       },
       "aVerificar": [
         "medioPago",
